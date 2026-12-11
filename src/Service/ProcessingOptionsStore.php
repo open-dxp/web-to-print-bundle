@@ -40,7 +40,7 @@ final class ProcessingOptionsStore
             return [];
         }
 
-        $options = Serialize::unserialize(file_get_contents($filePath));
+        $options = Serialize::unserialize(file_get_contents($filePath), ['allowed_classes' => false]);
 
         return is_array($options) ? $options : [];
     }
