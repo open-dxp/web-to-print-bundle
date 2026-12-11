@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.2.1
+- [BUGFIX] Print documents read stored processing options as arrays only
 - [CHORE] Check dependencies, code and commits for security issues
 
 ## 1.2.0
